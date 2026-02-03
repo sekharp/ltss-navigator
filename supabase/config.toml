@@ -1,0 +1,26 @@
+project_id = "nwrakkaxqgzjuhkvajtl"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public"]
+max_rows = 1000
+
+[functions.personalized-roadmap]
+verify_jwt = false
+
+[functions.ai-qa-chat]
+verify_jwt = false
+
+[functions.savings-simulation]
+verify_jwt = false
+
+[functions.generate-pdf-plan]
+verify_jwt = false
+
+[functions.referral-reasoning]
+verify_jwt = false
+
+[functions.care-journey-estimate]
+verify_jwt = false

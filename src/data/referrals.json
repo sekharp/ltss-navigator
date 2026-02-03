@@ -1,0 +1,1694 @@
+[
+  {
+    "state_code": "AL",
+    "adrc_or_aaa": [
+      {
+        "name": "Alabama Department of Senior Services",
+        "url": "https://www.alabamaageline.gov/",
+        "phone": "1-800-243-5463"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Alabama State Health Insurance Assistance Program (SHIP)",
+        "url": "https://www.alabamaageline.gov/ship/",
+        "phone": "1-800-243-5463"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Services Alabama",
+        "url": "https://www.legalservicesalabama.org/",
+        "phone": "1-866-456-4995"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Independent Living Resources of Greater Birmingham",
+        "url": "https://www.ilrgb.org/",
+        "phone": "205-251-2223"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "AK",
+    "adrc_or_aaa": [
+      {
+        "name": "Alaska Aging & Disability Resource Center",
+        "url": "https://dhss.alaska.gov/dsds/Pages/adrc/",
+        "phone": "1-877-625-2372"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Alaska Medicare Information Office",
+        "url": "https://dhss.alaska.gov/dsds/Pages/medicare/",
+        "phone": "1-800-478-6065"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Alaska Legal Services Corporation",
+        "url": "https://www.alsc-law.org/",
+        "phone": "1-888-478-2572"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Access Alaska",
+        "url": "https://www.accessalaska.org/",
+        "phone": "907-248-4777"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "AZ",
+    "adrc_or_aaa": [
+      {
+        "name": "Arizona Division of Aging & Adult Services",
+        "url": "https://des.az.gov/services/aging-and-adult/area-agencies-aging",
+        "phone": "1-877-767-2385"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Arizona State Health Insurance Assistance Program",
+        "url": "https://des.az.gov/services/aging-and-adult/state-health-insurance-assistance-program-ship",
+        "phone": "1-800-432-4040"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Community Legal Services",
+        "url": "https://clsaz.org/",
+        "phone": "1-800-852-9075"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Arizona Center for Disability Law",
+        "url": "https://www.acdl.com/",
+        "phone": "1-800-927-2260"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "AR",
+    "adrc_or_aaa": [
+      {
+        "name": "Arkansas Division of Aging, Adult & Behavioral Health Services",
+        "url": "https://humanservices.arkansas.gov/divisions/aging-adult-behavioral-health-services/",
+        "phone": "1-800-482-8049"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Arkansas Senior Health Insurance Information Program (SHIIP)",
+        "url": "https://insurance.arkansas.gov/pages/consumer-services/senior-health/",
+        "phone": "1-800-224-6330"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid of Arkansas",
+        "url": "https://arlegalaid.org/",
+        "phone": "1-800-952-9243"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Sources for Community Independent Living Services",
+        "url": "https://www.sources.org/",
+        "phone": "479-442-5600"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "CA",
+    "adrc_or_aaa": [
+      {
+        "name": "California Department of Aging",
+        "url": "https://aging.ca.gov/",
+        "phone": "1-800-510-2020"
+      },
+      {
+        "name": "California Health Insurance Counseling & Advocacy Program (HICAP)",
+        "url": "https://www.aging.ca.gov/programs-and-services/hicap/",
+        "phone": "1-800-434-0222"
+      }
+    ],
+    "ship": [
+      {
+        "name": "California HICAP",
+        "url": "https://www.aging.ca.gov/programs-and-services/hicap/",
+        "phone": "1-800-434-0222"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Association of California",
+        "url": "https://laaconline.org/",
+        "phone": "Contact local office"
+      },
+      {
+        "name": "California Advocates for Nursing Home Reform",
+        "url": "https://www.canhr.org/",
+        "phone": "1-800-474-1116"
+      }
+    ],
+    "cil": [
+      {
+        "name": "California Foundation for Independent Living Centers",
+        "url": "https://www.cfilc.org/",
+        "phone": "916-325-1690"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "CO",
+    "adrc_or_aaa": [
+      {
+        "name": "Colorado Department of Human Services - Aging & Adult Services",
+        "url": "https://www.colorado.gov/cdhs/aging-adult-services",
+        "phone": "1-844-493-8255"
+      },
+      {
+        "name": "Denver Regional Council of Governments Area Agency on Aging",
+        "url": "https://drcog.org/services/aging-resources",
+        "phone": "303-480-6700"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Colorado SHIP (State Health Insurance Assistance Program)",
+        "url": "https://www.colorado.gov/dora/ship",
+        "phone": "1-888-696-7213"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Colorado Legal Services",
+        "url": "https://www.coloradolegalservices.org/",
+        "phone": "303-837-1313"
+      },
+      {
+        "name": "Colorado Bar Association - Elder Law Section",
+        "url": "https://www.cobar.org/For-the-Public/Find-a-Lawyer",
+        "phone": "303-860-1115"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Atlantis Community (Center for Independent Living)",
+        "url": "https://www.atlantiscommunity.org/",
+        "phone": "303-233-3122"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "CT",
+    "adrc_or_aaa": [
+      {
+        "name": "Connecticut Aging & Disability Resource Centers",
+        "url": "https://portal.ct.gov/AgingandDisability",
+        "phone": "1-800-994-9422"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Connecticut CHOICES Program",
+        "url": "https://portal.ct.gov/AgingandDisability/Content/Programs/CHOICES",
+        "phone": "1-800-994-9422"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Connecticut Legal Services",
+        "url": "https://ctlegal.org/",
+        "phone": "1-800-453-3320"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Independence Unlimited",
+        "url": "https://independenceunlimited.org/",
+        "phone": "860-523-5021"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "DE",
+    "adrc_or_aaa": [
+      {
+        "name": "Delaware Aging & Disability Resource Center",
+        "url": "https://dhss.delaware.gov/dsaapd/adrc.html",
+        "phone": "1-800-223-9074"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Delaware Medicare Assistance Bureau (DMAB)",
+        "url": "https://insurance.delaware.gov/dmab/",
+        "phone": "1-800-336-9500"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Delaware Community Legal Aid Society",
+        "url": "https://www.declasi.org/",
+        "phone": "302-575-0660"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Independent Resources Inc.",
+        "url": "https://www.ikirinc.org/",
+        "phone": "302-765-0191"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "DC",
+    "adrc_or_aaa": [
+      {
+        "name": "DC Office on Aging",
+        "url": "https://dcoa.dc.gov/",
+        "phone": "202-724-5626"
+      }
+    ],
+    "ship": [
+      {
+        "name": "DC Health Insurance Counseling Project",
+        "url": "https://dcoa.dc.gov/service/health-insurance-counseling",
+        "phone": "202-994-6272"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of DC",
+        "url": "https://www.legalaiddc.org/",
+        "phone": "202-628-1161"
+      }
+    ],
+    "cil": [
+      {
+        "name": "DC Center for Independent Living",
+        "url": "https://www.dccil.org/",
+        "phone": "202-388-0033"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "FL",
+    "adrc_or_aaa": [
+      {
+        "name": "Florida Department of Elder Affairs - Aging Resource Centers",
+        "url": "https://elderaffairs.org/programs-services/aging-resource-centers/",
+        "phone": "1-866-467-4624"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Florida SHINE (Serving Health Insurance Needs of Elders)",
+        "url": "https://floridashine.org/",
+        "phone": "1-800-963-5337"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Florida Legal Services",
+        "url": "https://www.floridalegal.org/",
+        "phone": "1-866-550-2929"
+      },
+      {
+        "name": "Elder Law Section - Florida Bar",
+        "url": "https://www.floridabar.org/directories/find-mbr/",
+        "phone": "850-561-5600"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Florida Association of Centers for Independent Living",
+        "url": "https://www.facil.org/",
+        "phone": "850-575-9621"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "GA",
+    "adrc_or_aaa": [
+      {
+        "name": "Georgia Division of Aging Services",
+        "url": "https://aging.georgia.gov/",
+        "phone": "1-866-552-4464"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Georgia Cares (GeorgiaCares)",
+        "url": "https://aging.georgia.gov/georgiacares",
+        "phone": "1-866-552-4464"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Georgia Legal Services Program",
+        "url": "https://www.glsp.org/",
+        "phone": "1-800-498-9469"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Disability LINK",
+        "url": "https://disabilitylink.org/",
+        "phone": "404-687-8890"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "HI",
+    "adrc_or_aaa": [
+      {
+        "name": "Hawaii Executive Office on Aging",
+        "url": "https://health.hawaii.gov/eoa/",
+        "phone": "1-808-586-0100"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Hawaii SAGE PLUS",
+        "url": "https://www.hawaiiship.org/",
+        "phone": "1-888-875-9229"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of Hawaii",
+        "url": "https://www.legalaidhawaii.org/",
+        "phone": "1-800-499-4302"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Hawaii Centers for Independent Living",
+        "url": "https://www.hcil.hawaii.gov/",
+        "phone": "808-522-5400"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "ID",
+    "adrc_or_aaa": [
+      {
+        "name": "Idaho Commission on Aging",
+        "url": "https://aging.idaho.gov/",
+        "phone": "1-877-471-2777"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Idaho Senior Health Insurance Benefits Advisors (SHIBA)",
+        "url": "https://doi.idaho.gov/shiba/",
+        "phone": "1-800-247-4422"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Idaho Legal Aid Services",
+        "url": "https://www.idaholegalaid.org/",
+        "phone": "1-866-345-0106"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Living Independence Network Corporation (LINC)",
+        "url": "https://www.lincidaho.org/",
+        "phone": "208-336-3335"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "IL",
+    "adrc_or_aaa": [
+      {
+        "name": "Illinois Department on Aging",
+        "url": "https://ilaging.illinois.gov/",
+        "phone": "1-800-252-8966"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Illinois Senior Health Insurance Program (SHIP)",
+        "url": "https://ilaging.illinois.gov/ship/",
+        "phone": "1-800-252-8966"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Chicago",
+        "url": "https://www.legalaidchicago.org/",
+        "phone": "312-341-1070"
+      },
+      {
+        "name": "Land of Lincoln Legal Aid",
+        "url": "https://www.lollaf.org/",
+        "phone": "1-877-342-7891"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Illinois Network of Centers for Independent Living",
+        "url": "https://www.incil.org/",
+        "phone": "217-523-2587"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "IN",
+    "adrc_or_aaa": [
+      {
+        "name": "Indiana Division of Aging",
+        "url": "https://www.in.gov/fssa/da/",
+        "phone": "1-800-986-3505"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Indiana State Health Insurance Assistance Program (SHIP)",
+        "url": "https://www.in.gov/idoi/consumers/state-health-insurance-assistance-program-ship/",
+        "phone": "1-800-452-4800"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Indiana Legal Services",
+        "url": "https://www.indianalegalservices.org/",
+        "phone": "1-844-243-8570"
+      }
+    ],
+    "cil": [
+      {
+        "name": "DAMAR Services",
+        "url": "https://www.damar.org/",
+        "phone": "317-856-5201"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "IA",
+    "adrc_or_aaa": [
+      {
+        "name": "Iowa Department on Aging",
+        "url": "https://www.iowaaging.gov/",
+        "phone": "1-800-532-3213"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Iowa Senior Health Insurance Information Program (SHIIP)",
+        "url": "https://shiip.iowa.gov/",
+        "phone": "1-800-351-4664"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Iowa Legal Aid",
+        "url": "https://www.iowalegalaid.org/",
+        "phone": "1-800-532-1275"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Central Iowa Center for Independent Living",
+        "url": "https://www.cicil.org/",
+        "phone": "515-243-1742"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "KS",
+    "adrc_or_aaa": [
+      {
+        "name": "Kansas Department for Aging & Disability Services",
+        "url": "https://www.kdads.ks.gov/",
+        "phone": "1-800-432-3535"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Kansas Senior Health Insurance Counseling for Kansas (SHICK)",
+        "url": "https://www.kdads.ks.gov/commissions/senior-services/shick",
+        "phone": "1-800-860-5260"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Kansas Legal Services",
+        "url": "https://www.kansaslegalservices.org/",
+        "phone": "1-800-723-6953"
+      }
+    ],
+    "cil": [
+      {
+        "name": "LINK (Living Independently in Northwest Kansas)",
+        "url": "https://www.linkinc.org/",
+        "phone": "1-800-569-5926"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "KY",
+    "adrc_or_aaa": [
+      {
+        "name": "Kentucky Department for Aging & Independent Living",
+        "url": "https://chfs.ky.gov/agencies/dail/",
+        "phone": "1-877-507-2111"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Kentucky State Health Insurance Assistance Program (SHIP)",
+        "url": "https://chfs.ky.gov/agencies/dail/Pages/ship.aspx",
+        "phone": "1-877-293-7447"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of Louisville",
+        "url": "https://www.laslou.org/",
+        "phone": "502-584-1254"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Center for Accessible Living",
+        "url": "https://www.calky.org/",
+        "phone": "502-589-6620"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "LA",
+    "adrc_or_aaa": [
+      {
+        "name": "Louisiana Governor's Office of Elderly Affairs",
+        "url": "https://goea.la.gov/",
+        "phone": "1-866-758-5035"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Louisiana Senior Health Insurance Information Program (SHIIP)",
+        "url": "https://www.ldi.la.gov/consumers/health-care-insurance/shiip",
+        "phone": "1-800-259-5300"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Southeast Louisiana Legal Services",
+        "url": "https://slls.org/",
+        "phone": "504-529-1000"
+      }
+    ],
+    "cil": [
+      {
+        "name": "New Horizons Independent Living Center",
+        "url": "https://www.newhorizons.org/",
+        "phone": "318-323-4374"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "ME",
+    "adrc_or_aaa": [
+      {
+        "name": "Maine Office of Aging & Disability Services",
+        "url": "https://www.maine.gov/dhhs/oads/",
+        "phone": "1-800-262-2232"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Maine State Health Insurance Assistance Program",
+        "url": "https://www.maine.gov/dhhs/oads/get-support/medicare-resource",
+        "phone": "1-800-262-2232"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Services for the Elderly",
+        "url": "https://mainelse.org/",
+        "phone": "1-800-750-5353"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Alpha One",
+        "url": "https://www.alphaonenow.org/",
+        "phone": "1-800-640-7200"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MD",
+    "adrc_or_aaa": [
+      {
+        "name": "Maryland Department of Aging",
+        "url": "https://aging.maryland.gov/",
+        "phone": "1-800-243-3425"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Maryland State Health Insurance Assistance Program",
+        "url": "https://aging.maryland.gov/Pages/state-health-insurance-assistance-program.aspx",
+        "phone": "1-800-243-3425"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Maryland Legal Aid",
+        "url": "https://www.mdlab.org/",
+        "phone": "410-539-5340"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Independence Now",
+        "url": "https://www.innow.org/",
+        "phone": "301-277-2839"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MA",
+    "adrc_or_aaa": [
+      {
+        "name": "Massachusetts Executive Office of Elder Affairs",
+        "url": "https://www.mass.gov/orgs/executive-office-of-elder-affairs",
+        "phone": "1-800-243-4636"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Massachusetts SHINE Program",
+        "url": "https://www.mass.gov/shine",
+        "phone": "1-800-243-4636"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Greater Boston Legal Services",
+        "url": "https://www.gbls.org/",
+        "phone": "617-371-1234"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Boston Center for Independent Living",
+        "url": "https://bostoncil.org/",
+        "phone": "617-338-6665"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MI",
+    "adrc_or_aaa": [
+      {
+        "name": "Michigan Aging & Adult Services Agency",
+        "url": "https://www.michigan.gov/mdhhs/adult-child-serv/adults-and-seniors",
+        "phone": "1-844-799-9876"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Michigan Medicare/Medicaid Assistance Program (MMAP)",
+        "url": "https://mmapinc.org/",
+        "phone": "1-800-803-7174"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Michigan Legal Help",
+        "url": "https://michiganlegalhelp.org/",
+        "phone": "Contact local office"
+      }
+    ],
+    "cil": [
+      {
+        "name": "disability network/Michigan",
+        "url": "https://www.dnmichigan.org/",
+        "phone": "517-339-3466"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MN",
+    "adrc_or_aaa": [
+      {
+        "name": "Minnesota Board on Aging",
+        "url": "https://mn.gov/board-on-aging/",
+        "phone": "1-800-333-2433"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Minnesota Senior LinkAge Line",
+        "url": "https://mn.gov/senior-linkage-line/",
+        "phone": "1-800-333-2433"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Service of Northeastern Minnesota",
+        "url": "https://www.lasnem.org/",
+        "phone": "1-800-726-9977"
+      },
+      {
+        "name": "Mid-Minnesota Legal Aid",
+        "url": "https://mylegalaid.org/",
+        "phone": "612-334-5970"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Metropolitan Center for Independent Living",
+        "url": "https://www.mcil-mn.org/",
+        "phone": "651-646-8342"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MS",
+    "adrc_or_aaa": [
+      {
+        "name": "Mississippi Division of Aging & Adult Services",
+        "url": "https://www.mdhs.ms.gov/adults-seniors/",
+        "phone": "1-800-948-3090"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Mississippi Insurance Counseling & Assistance Program",
+        "url": "https://www.mid.ms.gov/consumers/programs/icap.aspx",
+        "phone": "1-800-948-3090"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Mississippi Center for Legal Services",
+        "url": "https://www.mslegalservices.org/",
+        "phone": "1-800-498-1804"
+      }
+    ],
+    "cil": [
+      {
+        "name": "LIFE of Mississippi",
+        "url": "https://www.lifeofms.com/",
+        "phone": "601-969-4009"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MO",
+    "adrc_or_aaa": [
+      {
+        "name": "Missouri Division of Senior & Disability Services",
+        "url": "https://health.mo.gov/seniors/",
+        "phone": "1-866-835-3505"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Missouri CLAIM (Community Leaders Assisting the Insured of Missouri)",
+        "url": "https://www.missouriclaim.org/",
+        "phone": "1-800-390-3330"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Services of Eastern Missouri",
+        "url": "https://lsem.org/",
+        "phone": "1-800-444-0514"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Paraquad",
+        "url": "https://www.paraquad.org/",
+        "phone": "314-289-4200"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "MT",
+    "adrc_or_aaa": [
+      {
+        "name": "Montana Senior & Long Term Care Division",
+        "url": "https://dphhs.mt.gov/sltc",
+        "phone": "1-800-551-3191"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Montana State Health Insurance Assistance Program",
+        "url": "https://dphhs.mt.gov/sltc/aging/ship",
+        "phone": "1-800-551-3191"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Montana Legal Services Association",
+        "url": "https://www.mtlsa.org/",
+        "phone": "1-800-666-6899"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Summit Independent Living Center",
+        "url": "https://www.summitilc.org/",
+        "phone": "406-728-1630"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NE",
+    "adrc_or_aaa": [
+      {
+        "name": "Nebraska State Unit on Aging",
+        "url": "https://dhhs.ne.gov/Pages/Aging.aspx",
+        "phone": "1-800-942-7830"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Nebraska Senior Health Insurance Information Program (SHIIP)",
+        "url": "https://doi.nebraska.gov/consumer/shiip",
+        "phone": "1-800-234-7119"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid of Nebraska",
+        "url": "https://www.legalaidofnebraska.org/",
+        "phone": "1-877-250-2016"
+      }
+    ],
+    "cil": [
+      {
+        "name": "League of Human Dignity",
+        "url": "https://www.leagueofhumandignity.com/",
+        "phone": "402-441-7871"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NV",
+    "adrc_or_aaa": [
+      {
+        "name": "Nevada Aging & Disability Services Division",
+        "url": "https://adsd.nv.gov/",
+        "phone": "1-866-535-5654"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Nevada State Health Insurance Assistance Program",
+        "url": "https://adsd.nv.gov/Programs/Medicare/SHIP/",
+        "phone": "1-800-307-4444"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Nevada Legal Services",
+        "url": "https://nevadalegalservices.org/",
+        "phone": "1-866-432-0404"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Northern Nevada Center for Independent Living",
+        "url": "https://www.nncil.org/",
+        "phone": "775-353-3599"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NH",
+    "adrc_or_aaa": [
+      {
+        "name": "New Hampshire Bureau of Elderly & Adult Services",
+        "url": "https://www.dhhs.nh.gov/programs-services/adult-elderly-services",
+        "phone": "1-800-351-1888"
+      }
+    ],
+    "ship": [
+      {
+        "name": "NH ServiceLink",
+        "url": "https://www.servicelink.nh.gov/",
+        "phone": "1-866-634-9412"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "New Hampshire Legal Assistance",
+        "url": "https://www.nhla.org/",
+        "phone": "1-800-639-5290"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Granite State Independent Living",
+        "url": "https://www.gsil.org/",
+        "phone": "1-800-826-3700"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NJ",
+    "adrc_or_aaa": [
+      {
+        "name": "New Jersey Division of Aging Services",
+        "url": "https://www.nj.gov/humanservices/doas/",
+        "phone": "1-877-222-3737"
+      }
+    ],
+    "ship": [
+      {
+        "name": "New Jersey SHIP (State Health Insurance Assistance Program)",
+        "url": "https://www.state.nj.us/humanservices/doas/services/ship/",
+        "phone": "1-800-792-8820"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Services of New Jersey",
+        "url": "https://www.lsnj.org/",
+        "phone": "1-888-576-5529"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Alliance for Disabled in Action",
+        "url": "https://www.adacil.org/",
+        "phone": "732-738-4388"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NM",
+    "adrc_or_aaa": [
+      {
+        "name": "New Mexico Aging & Long-Term Services Department",
+        "url": "https://nmaging.state.nm.us/",
+        "phone": "1-800-432-2080"
+      }
+    ],
+    "ship": [
+      {
+        "name": "New Mexico State Health Insurance Assistance Program",
+        "url": "https://nmaging.state.nm.us/services/ship/",
+        "phone": "1-800-432-2080"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "New Mexico Legal Aid",
+        "url": "https://www.newmexicolegalaid.org/",
+        "phone": "1-833-545-4357"
+      }
+    ],
+    "cil": [
+      {
+        "name": "New Vistas Independent Living Center",
+        "url": "https://newvistas.org/",
+        "phone": "505-266-4511"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NY",
+    "adrc_or_aaa": [
+      {
+        "name": "New York State Office for the Aging - Aging & Disability Resource Centers",
+        "url": "https://aging.ny.gov/aging-disability-resource-centers",
+        "phone": "1-800-342-9871"
+      }
+    ],
+    "ship": [
+      {
+        "name": "New York Health Insurance Information Counseling & Assistance Program (HIICAP)",
+        "url": "https://aging.ny.gov/health-insurance-information-counseling-assistance-program-hiicap",
+        "phone": "1-800-701-0501"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of New York",
+        "url": "https://www.legalaidnyc.org/",
+        "phone": "212-577-3300"
+      },
+      {
+        "name": "New York State Bar Association - Elder Law Section",
+        "url": "https://nysba.org/sections/elder-law/",
+        "phone": "518-463-3200"
+      }
+    ],
+    "cil": [
+      {
+        "name": "New York Association of Independent Living (NYAIL)",
+        "url": "https://www.ilny.org/",
+        "phone": "518-465-4650"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "NC",
+    "adrc_or_aaa": [
+      {
+        "name": "North Carolina Division of Aging & Adult Services",
+        "url": "https://www.ncdhhs.gov/divisions/aging-and-adult-services",
+        "phone": "1-800-662-7030"
+      }
+    ],
+    "ship": [
+      {
+        "name": "North Carolina Seniors Health Insurance Information Program (SHIIP)",
+        "url": "https://www.ncdoi.gov/shiip",
+        "phone": "1-855-408-1212"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid of North Carolina",
+        "url": "https://www.legalaidnc.org/",
+        "phone": "1-866-219-5262"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Alliance of Disability Advocates",
+        "url": "https://www.adanc.org/",
+        "phone": "704-537-0550"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "ND",
+    "adrc_or_aaa": [
+      {
+        "name": "North Dakota Aging Services",
+        "url": "https://www.nd.gov/dhs/services/adultsaging/",
+        "phone": "1-800-755-8521"
+      }
+    ],
+    "ship": [
+      {
+        "name": "North Dakota State Health Insurance Assistance Program",
+        "url": "https://ndins.com/ship",
+        "phone": "1-888-575-6611"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Services of North Dakota",
+        "url": "https://www.legalassist.org/",
+        "phone": "1-800-634-5263"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Freedom Resource Center",
+        "url": "https://www.freedomrc.org/",
+        "phone": "1-800-450-0459"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "OH",
+    "adrc_or_aaa": [
+      {
+        "name": "Ohio Department of Aging",
+        "url": "https://aging.ohio.gov/",
+        "phone": "1-800-266-4346"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Ohio Senior Health Insurance Information Program (OSHIIP)",
+        "url": "https://insurance.ohio.gov/consumers/oshiip",
+        "phone": "1-800-686-1578"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of Cleveland",
+        "url": "https://lasclev.org/",
+        "phone": "216-687-1900"
+      },
+      {
+        "name": "Ohio State Legal Services",
+        "url": "https://www.oslsa.org/",
+        "phone": "1-866-529-6446"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Services for Independent Living",
+        "url": "https://www.sil-oh.org/",
+        "phone": "330-344-1362"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "OK",
+    "adrc_or_aaa": [
+      {
+        "name": "Oklahoma Aging Services Division",
+        "url": "https://oklahoma.gov/okdhs/services/aging.html",
+        "phone": "1-800-211-2116"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Oklahoma Senior Health Insurance Counseling Program (SHICP)",
+        "url": "https://www.ok.gov/oid/SHICP.html",
+        "phone": "1-800-763-2828"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Services of Oklahoma",
+        "url": "https://www.legalaidok.org/",
+        "phone": "1-888-534-5243"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Ability Resources",
+        "url": "https://www.ability-resources.org/",
+        "phone": "918-592-1235"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "OR",
+    "adrc_or_aaa": [
+      {
+        "name": "Oregon Aging & People with Disabilities",
+        "url": "https://www.oregon.gov/odhs/apd/",
+        "phone": "1-855-673-2372"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Oregon Senior Health Insurance Benefits Assistance (SHIBA)",
+        "url": "https://dfr.oregon.gov/help/senior-health-insurance-benefits-assistance-shiba",
+        "phone": "1-800-722-4134"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Services of Oregon",
+        "url": "https://lasoregon.org/",
+        "phone": "1-866-246-4433"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Independent Living Resources",
+        "url": "https://www.ilr.org/",
+        "phone": "503-232-7411"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "PA",
+    "adrc_or_aaa": [
+      {
+        "name": "Pennsylvania Department of Aging",
+        "url": "https://www.aging.pa.gov/",
+        "phone": "1-800-753-8827"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Pennsylvania APPRISE",
+        "url": "https://www.aging.pa.gov/aging-services/apprise/",
+        "phone": "1-800-783-7067"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Pennsylvania Legal Aid Network",
+        "url": "https://palegalaid.net/",
+        "phone": "Contact local office"
+      },
+      {
+        "name": "SeniorLAW Center",
+        "url": "https://seniorlawcenter.org/",
+        "phone": "215-988-1244"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Center for Independent Living of Central PA",
+        "url": "https://www.cilcp.org/",
+        "phone": "717-731-1900"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "RI",
+    "adrc_or_aaa": [
+      {
+        "name": "Rhode Island Division of Elderly Affairs",
+        "url": "https://dea.ri.gov/",
+        "phone": "401-462-4000"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Rhode Island SHIP (Senior Health Insurance Program)",
+        "url": "https://dea.ri.gov/programs-and-services/senior-health-insurance-program",
+        "phone": "401-462-4000"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Rhode Island Legal Services",
+        "url": "https://www.rils.org/",
+        "phone": "401-274-2652"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Ocean State Center for Independent Living",
+        "url": "https://www.oscil.org/",
+        "phone": "401-738-1013"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "SC",
+    "adrc_or_aaa": [
+      {
+        "name": "South Carolina Lieutenant Governor's Office on Aging",
+        "url": "https://aging.sc.gov/",
+        "phone": "1-800-868-9095"
+      }
+    ],
+    "ship": [
+      {
+        "name": "South Carolina Insurance Counseling Assistance & Referrals for Elders (I-CARE)",
+        "url": "https://aging.sc.gov/programs-and-services/insurance-counseling",
+        "phone": "1-800-868-9095"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "South Carolina Legal Services",
+        "url": "https://sclegal.org/",
+        "phone": "1-888-346-5592"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Able South Carolina",
+        "url": "https://www.able-sc.org/",
+        "phone": "803-779-5121"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "SD",
+    "adrc_or_aaa": [
+      {
+        "name": "South Dakota Division of Long Term Services & Supports",
+        "url": "https://dhs.sd.gov/ltss/",
+        "phone": "1-866-854-5465"
+      }
+    ],
+    "ship": [
+      {
+        "name": "South Dakota SHINE (Senior Health Information & Insurance Education)",
+        "url": "https://dhs.sd.gov/ltss/shine.aspx",
+        "phone": "1-800-536-8197"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "East River Legal Services",
+        "url": "https://www.erlservices.org/",
+        "phone": "1-800-952-3015"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Western Resources for Independent Living",
+        "url": "https://www.wril.org/",
+        "phone": "1-800-529-0003"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "TN",
+    "adrc_or_aaa": [
+      {
+        "name": "Tennessee Commission on Aging & Disability",
+        "url": "https://www.tn.gov/aging/",
+        "phone": "1-866-836-6678"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Tennessee State Health Insurance Assistance Program",
+        "url": "https://www.tn.gov/aging/our-programs/state-health-insurance-assistance-program--ship-.html",
+        "phone": "1-877-801-0044"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Society of Middle Tennessee",
+        "url": "https://las.org/",
+        "phone": "615-780-7123"
+      }
+    ],
+    "cil": [
+      {
+        "name": "disAbility Resource Center",
+        "url": "https://www.drctn.org/",
+        "phone": "865-637-3666"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "TX",
+    "adrc_or_aaa": [
+      {
+        "name": "Texas Health and Human Services - Aging & Disability Services",
+        "url": "https://hhs.texas.gov/services/aging",
+        "phone": "2-1-1"
+      },
+      {
+        "name": "Texas Association of Area Agencies on Aging",
+        "url": "https://www.t4a.org/",
+        "phone": "512-451-8753"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Texas Health Information Counseling & Advocacy Program (HICAP)",
+        "url": "https://hhs.texas.gov/services/aging/health-information-counseling-advocacy-program-hicap",
+        "phone": "1-800-252-3439"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid of Texas",
+        "url": "https://www.texaslawhelp.org/",
+        "phone": "1-833-457-5342"
+      },
+      {
+        "name": "State Bar of Texas - Elder Law Section",
+        "url": "https://www.texasbar.com/",
+        "phone": "512-463-1463"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Texas Association of Centers for Independent Living (TACIL)",
+        "url": "https://www.tacil.org/",
+        "phone": "512-371-7353"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "UT",
+    "adrc_or_aaa": [
+      {
+        "name": "Utah Division of Aging & Adult Services",
+        "url": "https://daas.utah.gov/",
+        "phone": "1-877-424-4640"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Utah State Health Insurance Assistance Program",
+        "url": "https://daas.utah.gov/seniors/utah-ship/",
+        "phone": "1-800-541-7735"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Utah Legal Services",
+        "url": "https://www.utahlegalservices.org/",
+        "phone": "1-800-662-4245"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Utah Independent Living Center",
+        "url": "https://www.uilc.org/",
+        "phone": "801-466-5565"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "VT",
+    "adrc_or_aaa": [
+      {
+        "name": "Vermont Department of Disabilities, Aging & Independent Living",
+        "url": "https://dail.vermont.gov/",
+        "phone": "1-800-642-5119"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Vermont State Health Insurance Assistance Program",
+        "url": "https://asd.vermont.gov/services/vermont-state-health-insurance-program-ship",
+        "phone": "1-800-642-5119"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Vermont Legal Aid",
+        "url": "https://www.vtlegalaid.org/",
+        "phone": "1-800-889-2047"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Vermont Center for Independent Living",
+        "url": "https://vcil.org/",
+        "phone": "1-800-639-1522"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "VA",
+    "adrc_or_aaa": [
+      {
+        "name": "Virginia Department for Aging & Rehabilitative Services",
+        "url": "https://www.dars.virginia.gov/",
+        "phone": "1-800-552-3402"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Virginia Insurance Counseling & Assistance Program (VICAP)",
+        "url": "https://www.vda.virginia.gov/vicap.htm",
+        "phone": "1-800-552-3402"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid Justice Center",
+        "url": "https://www.justice4all.org/",
+        "phone": "1-888-386-3210"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Endependence Center",
+        "url": "https://www.endependence.org/",
+        "phone": "757-461-8007"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "WA",
+    "adrc_or_aaa": [
+      {
+        "name": "Washington Aging & Long-Term Support Administration",
+        "url": "https://www.dshs.wa.gov/altsa",
+        "phone": "1-800-422-3263"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Washington Statewide Health Insurance Benefits Advisors (SHIBA)",
+        "url": "https://www.insurance.wa.gov/statewide-health-insurance-benefits-advisors-shiba",
+        "phone": "1-800-562-6900"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Northwest Justice Project",
+        "url": "https://nwjustice.org/",
+        "phone": "1-888-201-1014"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Alliance of People with disAbilities",
+        "url": "https://www.disabilitypride.org/",
+        "phone": "206-545-7055"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "WV",
+    "adrc_or_aaa": [
+      {
+        "name": "West Virginia Bureau of Senior Services",
+        "url": "https://dhhr.wv.gov/bss/",
+        "phone": "1-877-987-3646"
+      }
+    ],
+    "ship": [
+      {
+        "name": "West Virginia State Health Insurance Assistance Program",
+        "url": "https://dhhr.wv.gov/bss/Pages/SHIP.aspx",
+        "phone": "1-877-987-4463"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Aid of West Virginia",
+        "url": "https://www.lawv.net/",
+        "phone": "1-866-255-4370"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Mountain State Centers for Independent Living",
+        "url": "https://www.mtstcil.org/",
+        "phone": "304-766-4624"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "WI",
+    "adrc_or_aaa": [
+      {
+        "name": "Wisconsin Aging & Disability Resource Centers",
+        "url": "https://dhs.wisconsin.gov/adrc/",
+        "phone": "1-866-904-2372"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Wisconsin Medigap Helpline",
+        "url": "https://www.dhs.wisconsin.gov/benefit-specialists/medigap.htm",
+        "phone": "1-800-242-1060"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Legal Action of Wisconsin",
+        "url": "https://www.legalaction.org/",
+        "phone": "1-888-743-5045"
+      }
+    ],
+    "cil": [
+      {
+        "name": "IndependenceFirst",
+        "url": "https://www.independencefirst.org/",
+        "phone": "414-291-7520"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  },
+  {
+    "state_code": "WY",
+    "adrc_or_aaa": [
+      {
+        "name": "Wyoming Department of Health Aging Division",
+        "url": "https://health.wyo.gov/aging/",
+        "phone": "1-800-442-2766"
+      }
+    ],
+    "ship": [
+      {
+        "name": "Wyoming State Health Insurance Information Program (WSHIIP)",
+        "url": "https://doi.wyo.gov/consumers/wyoming-senior-health-insurance-information-program-wshiip",
+        "phone": "1-800-856-4398"
+      }
+    ],
+    "legal_aid": [
+      {
+        "name": "Wyoming Legal Services",
+        "url": "https://www.legalhelpwy.org/",
+        "phone": "1-877-432-9955"
+      }
+    ],
+    "cil": [
+      {
+        "name": "Wyoming Independent Living",
+        "url": "https://wilr.org/",
+        "phone": "307-266-6956"
+      }
+    ],
+    "notes": "Prefer nonprofit/public navigators."
+  }
+]

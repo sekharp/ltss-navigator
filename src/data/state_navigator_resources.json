@@ -1,0 +1,2231 @@
+{
+  "AL": {
+    "name": "Alabama",
+    "medicaid": {
+      "agency": "Alabama Medicaid Agency",
+      "phone": "(334) 242-5000",
+      "website": "https://www.medicaid.alabama.gov",
+      "ltssPhone": "(334) 242-5600",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Alabama Department of Senior Services",
+        "phone": "(334) 242-5743",
+        "website": "https://www.alabamaageline.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Alabama ADRC Network",
+        "phone": "(334) 242-5743",
+        "website": "https://www.alabamaageline.gov/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Alabama SHIP",
+      "phone": "(334) 242-5743",
+      "website": "https://www.alabamaageline.gov/medicare-help"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services Alabama",
+        "phone": "(334) 832-4570",
+        "website": "https://www.legalservicesalabama.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=AL",
+      "stateBar": {
+        "name": "Alabama State Bar Elder Law Section",
+        "website": "https://www.alabar.org/for-the-public/lawyer-referral-service/"
+      }
+    }
+  },
+  "AK": {
+    "name": "Alaska",
+    "medicaid": {
+      "agency": "Alaska Department of Health",
+      "phone": "(907) 465-3030",
+      "website": "https://dhss.alaska.gov/dph/Medicaid",
+      "ltssPhone": "(907) 465-3347",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Alaska Commission on Aging",
+        "phone": "(907) 465-4879",
+        "website": "https://dhss.alaska.gov/acoa",
+        "coverage": "Statewide aging services"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Alaska ADRC",
+        "phone": "(907) 465-4879",
+        "website": "https://dhss.alaska.gov/acoa/Pages/adrc.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Alaska Medicare Information Office",
+      "phone": "(800) 478-6065",
+      "website": "https://dhss.alaska.gov/acoa/Pages/medicare.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Alaska Legal Services Corporation",
+        "phone": "(907) 272-9431",
+        "website": "https://www.alsc-law.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=AK",
+      "stateBar": {
+        "name": "Alaska Bar Association",
+        "website": "https://www.alaskabar.org/for-the-public/find-a-lawyer"
+      }
+    }
+  },
+  "AZ": {
+    "name": "Arizona",
+    "medicaid": {
+      "agency": "Arizona Health Care Cost Containment System (AHCCCS)",
+      "phone": "(602) 417-4000",
+      "website": "https://www.azahcccs.gov",
+      "ltssPhone": "(602) 417-4451",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Area Agency on Aging Region One",
+        "phone": "(602) 264-2255",
+        "website": "https://www.aaaphx.org",
+        "coverage": "Maricopa County"
+      },
+      {
+        "name": "Pima Council on Aging",
+        "phone": "(520) 790-7262",
+        "website": "https://www.pcoa.org",
+        "coverage": "Pima County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Arizona ADRC",
+        "phone": "(602) 542-4446",
+        "website": "https://des.az.gov/services/aging-and-adult/aging-disability-resource-center",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Arizona SHIP",
+      "phone": "(800) 432-4040",
+      "website": "https://des.az.gov/services/aging-and-adult/medicare-assistance"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Arizona Center for Law in the Public Interest",
+        "phone": "(602) 258-3434",
+        "website": "https://www.aclpi.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=AZ",
+      "stateBar": {
+        "name": "State Bar of Arizona Elder Law Section",
+        "website": "https://www.azbar.org/for-the-public/find-a-lawyer"
+      }
+    }
+  },
+  "AR": {
+    "name": "Arkansas",
+    "medicaid": {
+      "agency": "Arkansas Department of Human Services",
+      "phone": "(501) 682-1001",
+      "website": "https://medicaid.mmis.arkansas.gov",
+      "ltssPhone": "(501) 682-8487",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Arkansas Division of Aging, Adult & Behavioral Health Services",
+        "phone": "(501) 682-2441",
+        "website": "https://humanservices.arkansas.gov/about-dhs/daabhs",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Arkansas ADRC",
+        "phone": "(501) 682-2441",
+        "website": "https://humanservices.arkansas.gov/about-dhs/daabhs/aging-adult-services",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Arkansas SHIP",
+      "phone": "(501) 682-2441",
+      "website": "https://humanservices.arkansas.gov/about-dhs/daabhs/aging-adult-services/senior-medicare-patrol"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Arkansas Legal Aid",
+        "phone": "(501) 376-3423",
+        "website": "https://www.arlegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=AR",
+      "stateBar": {
+        "name": "Arkansas Bar Association",
+        "website": "https://www.arkbar.com/for-the-public/find-a-lawyer"
+      }
+    }
+  },
+  "CA": {
+    "name": "California",
+    "medicaid": {
+      "agency": "California Department of Health Care Services",
+      "phone": "(916) 445-4171",
+      "website": "https://www.dhcs.ca.gov",
+      "ltssPhone": "(916) 552-9105",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Los Angeles County Area Agency on Aging",
+        "phone": "(213) 738-2600",
+        "website": "https://wdacs.lacounty.gov/programs/area-agency-on-aging/",
+        "coverage": "Los Angeles County"
+      },
+      {
+        "name": "San Francisco Department of Disability and Aging Services",
+        "phone": "(415) 355-6700",
+        "website": "https://www.sfhsa.org/services/jobs-benefits/disability-and-aging-services",
+        "coverage": "San Francisco County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "California ADRC",
+        "phone": "(916) 419-7500",
+        "website": "https://www.aging.ca.gov/Programs_and_Services/Access_Services/ADRC/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "California HICAP",
+      "phone": "(800) 434-0222",
+      "website": "https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "California Elder Justice Coalition",
+        "phone": "(415) 861-4444",
+        "website": "https://www.legalaidatwork.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=CA",
+      "stateBar": {
+        "name": "State Bar of California",
+        "website": "https://www.calbar.ca.gov/Public/Need-Legal-Help/Using-a-Lawyer/Find-a-Lawyer"
+      }
+    }
+  },
+  "CO": {
+    "name": "Colorado",
+    "medicaid": {
+      "agency": "Colorado Department of Health Care Policy & Financing",
+      "phone": "(303) 866-2993",
+      "website": "https://www.colorado.gov/hcpf",
+      "ltssPhone": "(303) 866-5700",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Denver Regional Council of Governments Area Agency on Aging",
+        "phone": "(303) 480-6700",
+        "website": "https://drcog.org/services/aging-resources",
+        "coverage": "Denver Metro Area"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Colorado ADRC",
+        "phone": "(303) 866-2800",
+        "website": "https://www.colorado.gov/pacific/cdhs/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Colorado SHIP",
+      "phone": "(888) 696-7213",
+      "website": "https://www.colorado.gov/pacific/dora/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Colorado Legal Services",
+        "phone": "(303) 837-1313",
+        "website": "https://www.coloradolegalservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=CO",
+      "stateBar": {
+        "name": "Colorado Bar Association",
+        "website": "https://www.cobar.org/For-the-Public/Find-a-Lawyer"
+      }
+    }
+  },
+  "CT": {
+    "name": "Connecticut",
+    "medicaid": {
+      "agency": "Connecticut Department of Social Services",
+      "phone": "(855) 626-6632",
+      "website": "https://www.ct.gov/dss/medicaid",
+      "ltssPhone": "(860) 424-5008",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Western Connecticut Area Agency on Aging",
+        "phone": "(203) 757-5449",
+        "website": "https://www.wcaaa.org",
+        "coverage": "Western Connecticut"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Connecticut ADRC",
+        "phone": "(860) 424-5274",
+        "website": "https://portal.ct.gov/AGING/Services/ADRC/Aging-and-Disability-Resource-Centers",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Connecticut SHIP",
+      "phone": "(800) 994-9422",
+      "website": "https://portal.ct.gov/AGING/Services/Medicare-Assistance/CHOICES-Program"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Connecticut Legal Services",
+        "phone": "(860) 344-0380",
+        "website": "https://www.ctlegal.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=CT",
+      "stateBar": {
+        "name": "Connecticut Bar Association",
+        "website": "https://www.ctbar.org/public/lawyer-referral"
+      }
+    }
+  },
+  "DE": {
+    "name": "Delaware",
+    "medicaid": {
+      "agency": "Delaware Health and Social Services",
+      "phone": "(302) 255-9040",
+      "website": "https://dhss.delaware.gov/dhss/dmma",
+      "ltssPhone": "(302) 424-7618",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Delaware Division of Services for Aging & Adults with Physical Disabilities",
+        "phone": "(302) 255-9390",
+        "website": "https://dhss.delaware.gov/dhss/dsaapd",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Delaware ADRC",
+        "phone": "(302) 255-9390",
+        "website": "https://dhss.delaware.gov/dhss/dsaapd/adrc.html",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Delaware Medicare Assistance Bureau",
+      "phone": "(800) 336-9500",
+      "website": "https://insurance.delaware.gov/information/medicare/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Delaware Community Legal Aid Society",
+        "phone": "(302) 575-0660",
+        "website": "https://www.declasi.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=DE",
+      "stateBar": {
+        "name": "Delaware State Bar Association",
+        "website": "https://www.dsba.org/for-the-public/lawyer-referral-service/"
+      }
+    }
+  },
+  "DC": {
+    "name": "District of Columbia",
+    "medicaid": {
+      "agency": "DC Department of Health Care Finance",
+      "phone": "(202) 442-5988",
+      "website": "https://dhcf.dc.gov",
+      "ltssPhone": "(202) 442-9075",
+      "hours": "Monday-Friday 8:15 AM - 4:45 PM"
+    },
+    "aaa": [
+      {
+        "name": "DC Office on Aging",
+        "phone": "(202) 724-5622",
+        "website": "https://dcoa.dc.gov",
+        "coverage": "District-wide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "DC ADRC",
+        "phone": "(202) 724-5626",
+        "website": "https://dcoa.dc.gov/service/aging-disability-resource-center-adrc",
+        "coverage": "District-wide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "DC SHIP",
+      "phone": "(202) 739-0668",
+      "website": "https://dcoa.dc.gov/service/ship-state-health-insurance-assistance-program"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Society of DC",
+        "phone": "(202) 628-1161",
+        "website": "https://www.legalaiddc.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=DC",
+      "stateBar": {
+        "name": "DC Bar",
+        "website": "https://www.dcbar.org/for-the-public/find-a-lawyer"
+      }
+    }
+  },
+  "FL": {
+    "name": "Florida",
+    "medicaid": {
+      "agency": "Florida Agency for Health Care Administration",
+      "phone": "(850) 488-3560",
+      "website": "https://www.fdhc.state.fl.us",
+      "ltssPhone": "(850) 488-3560",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Area Agency on Aging of Miami-Dade/Monroe",
+        "phone": "(305) 670-4357",
+        "website": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1518102630474463",
+        "coverage": "Miami-Dade & Monroe Counties"
+      },
+      {
+        "name": "Area Agency on Aging for Southwest Florida",
+        "phone": "(239) 652-6900",
+        "website": "https://www.aaaswfl.org",
+        "coverage": "Southwest Florida"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Florida ADRC",
+        "phone": "(850) 414-2000",
+        "website": "https://elderaffairs.org/programs-services/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Florida SHINE",
+      "phone": "(800) 963-5337",
+      "website": "https://floridashine.org"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Florida Legal Services",
+        "phone": "(850) 385-9007",
+        "website": "https://www.floridalegal.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=FL",
+      "stateBar": {
+        "name": "Florida Bar Elder Law Section",
+        "website": "https://www.floridabar.org/public/lawyerreferral/"
+      }
+    }
+  },
+  "GA": {
+    "name": "Georgia",
+    "medicaid": {
+      "agency": "Georgia Department of Community Health",
+      "phone": "(404) 656-4507",
+      "website": "https://dch.georgia.gov",
+      "ltssPhone": "(404) 651-6330",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Atlanta Regional Commission Area Agency on Aging",
+        "phone": "(404) 463-3100",
+        "website": "https://atlantaregional.org/community/aging/",
+        "coverage": "Metro Atlanta"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Georgia ADRC",
+        "phone": "(866) 552-4464",
+        "website": "https://aging.georgia.gov/programs/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Georgia SHIP",
+      "phone": "(866) 552-4464",
+      "website": "https://aging.georgia.gov/programs/georgiacares"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Georgia Legal Aid",
+        "phone": "(833) 775-5342",
+        "website": "https://www.glsp.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=GA",
+      "stateBar": {
+        "name": "State Bar of Georgia",
+        "website": "https://www.gabar.org/forthepublic/findalawyer.cfm"
+      }
+    }
+  },
+  "HI": {
+    "name": "Hawaii",
+    "medicaid": {
+      "agency": "Hawaii Department of Human Services",
+      "phone": "(808) 692-8050",
+      "website": "https://humanservices.hawaii.gov/mqd/",
+      "ltssPhone": "(808) 692-8089",
+      "hours": "Monday-Friday 7:45 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Executive Office on Aging",
+        "phone": "(808) 586-0100",
+        "website": "https://health.hawaii.gov/eoa/",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Hawaii ADRC",
+        "phone": "(808) 586-0100",
+        "website": "https://health.hawaii.gov/eoa/programs/adrc-aging-disability-resource-center/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Hawaii SHIP",
+      "phone": "(808) 586-7299",
+      "website": "https://health.hawaii.gov/eoa/programs/sage-plus/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Society of Hawaii",
+        "phone": "(808) 536-4302",
+        "website": "https://www.legalaidhawaii.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=HI",
+      "stateBar": {
+        "name": "Hawaii State Bar Association",
+        "website": "https://hsba.org/HSBA_2020/For_the_Public/Lawyer_Referral_Service/HSBA_2020/Public/LRS.aspx"
+      }
+    }
+  },
+  "ID": {
+    "name": "Idaho",
+    "medicaid": {
+      "agency": "Idaho Department of Health and Welfare",
+      "phone": "(208) 334-5500",
+      "website": "https://healthandwelfare.idaho.gov/Services/MedicalAssistanceMedicaid/tabid/1392/Default.aspx",
+      "ltssPhone": "(208) 334-5774",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Idaho Commission on Aging",
+        "phone": "(208) 334-3833",
+        "website": "https://aging.idaho.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Idaho ADRC",
+        "phone": "(208) 334-3833",
+        "website": "https://aging.idaho.gov/seniors/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Idaho SHIP",
+      "phone": "(800) 247-4422",
+      "website": "https://aging.idaho.gov/seniors/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Idaho Legal Aid Services",
+        "phone": "(208) 746-7541",
+        "website": "https://www.idaholegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=ID",
+      "stateBar": {
+        "name": "Idaho State Bar",
+        "website": "https://isb.idaho.gov/public-resources/find-an-attorney/"
+      }
+    }
+  },
+  "IL": {
+    "name": "Illinois",
+    "medicaid": {
+      "agency": "Illinois Department of Healthcare and Family Services",
+      "phone": "(217) 782-1200",
+      "website": "https://www.illinois.gov/hfs",
+      "ltssPhone": "(217) 782-2570",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Chicago Department of Family & Support Services",
+        "phone": "(312) 744-4016",
+        "website": "https://www.chicago.gov/city/en/depts/fss/provdrs/aging.html",
+        "coverage": "Chicago"
+      },
+      {
+        "name": "Suburban Cook County AAA",
+        "phone": "(708) 383-0258",
+        "website": "https://www.ageoptions.org",
+        "coverage": "Suburban Cook County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Illinois ADRC",
+        "phone": "(217) 785-9020",
+        "website": "https://www2.illinois.gov/aging/CommunityServices/ADRCProject/Pages/default.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Illinois SHIP",
+      "phone": "(800) 548-9034",
+      "website": "https://www2.illinois.gov/aging/ship/Pages/default.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Chicago",
+        "phone": "(312) 341-1070",
+        "website": "https://www.legalaidchicago.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=IL",
+      "stateBar": {
+        "name": "Illinois State Bar Association",
+        "website": "https://www.isba.org/public/illinoislawyer"
+      }
+    }
+  },
+  "IN": {
+    "name": "Indiana",
+    "medicaid": {
+      "agency": "Indiana Family and Social Services Administration",
+      "phone": "(317) 234-3552",
+      "website": "https://www.in.gov/fssa/ompp/",
+      "ltssPhone": "(317) 232-7020",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Indianapolis Area Agency on Aging",
+        "phone": "(317) 803-3660",
+        "website": "https://www.cicoa.org",
+        "coverage": "Central Indiana"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Indiana ADRC",
+        "phone": "(800) 986-3505",
+        "website": "https://www.in.gov/fssa/da/community-services/aging-disability-resource-centers-adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Indiana SHIP",
+      "phone": "(800) 452-4800",
+      "website": "https://www.in.gov/idoi/division-of-consumer-services/senior-health-insurance-information-program-ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Indiana Legal Services",
+        "phone": "(317) 631-9410",
+        "website": "https://www.indianalegalservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=IN",
+      "stateBar": {
+        "name": "Indiana State Bar Association",
+        "website": "https://www.inbar.org/for-the-public/find-a-lawyer/"
+      }
+    }
+  },
+  "IA": {
+    "name": "Iowa",
+    "medicaid": {
+      "agency": "Iowa Department of Human Services",
+      "phone": "(515) 256-4606",
+      "website": "https://dhs.iowa.gov/ime/members",
+      "ltssPhone": "(515) 256-4606",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Iowa Department on Aging",
+        "phone": "(515) 725-3333",
+        "website": "https://www.iowaaging.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Iowa ADRC",
+        "phone": "(515) 725-3333",
+        "website": "https://www.iowaaging.gov/programs/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Iowa SHIP",
+      "phone": "(800) 351-4664",
+      "website": "https://www.iowaaging.gov/programs/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Iowa Legal Aid",
+        "phone": "(800) 532-1275",
+        "website": "https://www.iowalegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=IA",
+      "stateBar": {
+        "name": "Iowa State Bar Association",
+        "website": "https://www.iowabar.org/page/FindLawyer"
+      }
+    }
+  },
+  "KS": {
+    "name": "Kansas",
+    "medicaid": {
+      "agency": "Kansas Department of Health and Environment",
+      "phone": "(785) 296-3981",
+      "website": "https://www.kancare.ks.gov",
+      "ltssPhone": "(785) 296-6965",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Kansas Department for Aging and Disability Services",
+        "phone": "(785) 296-4986",
+        "website": "https://www.kdads.ks.gov/commissions/commission-on-aging",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Kansas ADRC",
+        "phone": "(785) 296-4986",
+        "website": "https://www.kdads.ks.gov/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Kansas SHIP",
+      "phone": "(800) 432-3535",
+      "website": "https://www.kdads.ks.gov/commissions/commission-on-aging/programs-services/senior-health-insurance-counseling-for-kansas"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Kansas Legal Services",
+        "phone": "(785) 233-2068",
+        "website": "https://www.kansaslegalservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=KS",
+      "stateBar": {
+        "name": "Kansas Bar Association",
+        "website": "https://www.ksbar.org/page/LawyerLocator"
+      }
+    }
+  },
+  "KY": {
+    "name": "Kentucky",
+    "medicaid": {
+      "agency": "Kentucky Cabinet for Health and Family Services",
+      "phone": "(502) 564-4321",
+      "website": "https://chfs.ky.gov/agencies/dms",
+      "ltssPhone": "(502) 564-6808",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Kentucky Office of Aging Services",
+        "phone": "(502) 564-6930",
+        "website": "https://chfs.ky.gov/agencies/dcbs/dail/oss",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Kentucky ADRC",
+        "phone": "(502) 564-6930",
+        "website": "https://chfs.ky.gov/agencies/dcbs/dail/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Kentucky SHIP",
+      "phone": "(877) 293-7447",
+      "website": "https://chfs.ky.gov/agencies/dcbs/dail/oss/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid of the Bluegrass",
+        "phone": "(859) 254-7746",
+        "website": "https://www.lablaw.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=KY",
+      "stateBar": {
+        "name": "Kentucky Bar Association",
+        "website": "https://www.kybar.org/page/findalawyer"
+      }
+    }
+  },
+  "LA": {
+    "name": "Louisiana",
+    "medicaid": {
+      "agency": "Louisiana Department of Health",
+      "phone": "(225) 342-9500",
+      "website": "https://ldh.la.gov/page/4111",
+      "ltssPhone": "(225) 342-9500",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Louisiana Governor's Office of Elderly Affairs",
+        "phone": "(225) 342-7100",
+        "website": "https://gov.louisiana.gov/page/elderly-affairs",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Louisiana ADRC",
+        "phone": "(225) 342-7100",
+        "website": "https://gov.louisiana.gov/page/elderly-affairs-adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Louisiana SHIP",
+      "phone": "(800) 259-5300",
+      "website": "https://gov.louisiana.gov/page/elderly-affairs-ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Southeast Louisiana Legal Services",
+        "phone": "(504) 529-1000",
+        "website": "https://www.slls.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=LA",
+      "stateBar": {
+        "name": "Louisiana State Bar Association",
+        "website": "https://www.lsba.org/public/findalawyer.aspx"
+      }
+    }
+  },
+  "ME": {
+    "name": "Maine",
+    "medicaid": {
+      "agency": "Maine Department of Health and Human Services",
+      "phone": "(207) 287-3707",
+      "website": "https://www.maine.gov/dhhs/ofi/programs-services/medicaid",
+      "ltssPhone": "(207) 287-9200",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Maine Office of Aging and Disability Services",
+        "phone": "(207) 287-9200",
+        "website": "https://www.maine.gov/dhhs/oads",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Maine ADRC",
+        "phone": "(207) 287-9200",
+        "website": "https://www.maine.gov/dhhs/oads/community-services/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Maine SHIP",
+      "phone": "(800) 750-5353",
+      "website": "https://www.maine.gov/pfr/insurance/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Maine Equal Justice Partners",
+        "phone": "(207) 626-7058",
+        "website": "https://www.mejp.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=ME",
+      "stateBar": {
+        "name": "Maine State Bar Association",
+        "website": "https://www.mainebar.org/page/PublicLawyerReferral"
+      }
+    }
+  },
+  "MD": {
+    "name": "Maryland",
+    "medicaid": {
+      "agency": "Maryland Department of Health",
+      "phone": "(410) 767-5800",
+      "website": "https://health.maryland.gov/mmcp/Pages/Home.aspx",
+      "ltssPhone": "(410) 767-1432",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Maryland Department of Aging",
+        "phone": "(410) 767-1100",
+        "website": "https://aging.maryland.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Maryland ADRC",
+        "phone": "(410) 767-1100",
+        "website": "https://aging.maryland.gov/Pages/adrc.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Maryland SHIP",
+      "phone": "(800) 243-3425",
+      "website": "https://aging.maryland.gov/Pages/ship.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Maryland Legal Aid",
+        "phone": "(410) 951-7777",
+        "website": "https://www.mdlab.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MD",
+      "stateBar": {
+        "name": "Maryland State Bar Association",
+        "website": "https://www.msba.org/for-the-public/lawyer-referral-service/"
+      }
+    }
+  },
+  "MA": {
+    "name": "Massachusetts",
+    "medicaid": {
+      "agency": "Massachusetts Executive Office of Health & Human Services",
+      "phone": "(617) 573-1600",
+      "website": "https://www.mass.gov/orgs/masshealth",
+      "ltssPhone": "(617) 573-1770",
+      "hours": "Monday-Friday 8:45 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Boston Commission on Affairs of the Elderly",
+        "phone": "(617) 635-4366",
+        "website": "https://www.boston.gov/departments/elderly-commission",
+        "coverage": "Boston"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Massachusetts ADRC",
+        "phone": "(617) 727-7750",
+        "website": "https://www.mass.gov/orgs/executive-office-of-elder-affairs",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Massachusetts SHIP",
+      "phone": "(800) 243-4636",
+      "website": "https://www.mass.gov/service-details/serving-the-health-information-needs-of-everyone-shine"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Greater Boston Legal Services",
+        "phone": "(617) 371-1234",
+        "website": "https://www.gbls.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MA",
+      "stateBar": {
+        "name": "Massachusetts Bar Association",
+        "website": "https://www.massbar.org/public/lawyer-referral-service"
+      }
+    }
+  },
+  "MI": {
+    "name": "Michigan",
+    "medicaid": {
+      "agency": "Michigan Department of Health & Human Services",
+      "phone": "(517) 373-3740",
+      "website": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid",
+      "ltssPhone": "(517) 284-0100",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Detroit Area Agency on Aging",
+        "phone": "(313) 446-4444",
+        "website": "https://www.daaa1a.org",
+        "coverage": "Detroit Metro"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Michigan ADRC",
+        "phone": "(517) 373-8230",
+        "website": "https://www.michigan.gov/mdhhs/adult-child-serv/aging-adult/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Michigan SHIP",
+      "phone": "(800) 803-7174",
+      "website": "https://www.michigan.gov/mdhhs/adult-child-serv/aging-adult/medicare/mmip"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services of South Central Michigan",
+        "phone": "(517) 394-2284",
+        "website": "https://www.lsscm.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MI",
+      "stateBar": {
+        "name": "State Bar of Michigan",
+        "website": "https://www.michbar.org/public_resources/lawyerreferral"
+      }
+    }
+  },
+  "MN": {
+    "name": "Minnesota",
+    "medicaid": {
+      "agency": "Minnesota Department of Human Services",
+      "phone": "(651) 431-2000",
+      "website": "https://www.dhs.state.mn.us/main/idcplg?IdcService=GET_DYNAMIC_CONVERSION&RevisionSelectionMethod=LatestReleased&dDocName=id_006254",
+      "ltssPhone": "(651) 431-4300",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Metropolitan Area Agency on Aging",
+        "phone": "(651) 641-8612",
+        "website": "https://www.metroaging.org",
+        "coverage": "Twin Cities Metro"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Minnesota ADRC",
+        "phone": "(651) 431-2500",
+        "website": "https://mn.gov/dhs/people-we-serve/seniors/health-care/health-care-programs/programs-and-services/adrc.jsp",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Minnesota SHIP",
+      "phone": "(800) 333-2433",
+      "website": "https://mn.gov/commerce/consumers/your-insurance/health-insurance/review-your-coverage/senior-linkage-line/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Southern Minnesota Regional Legal Services",
+        "phone": "(507) 387-5588",
+        "website": "https://www.smrls.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MN",
+      "stateBar": {
+        "name": "Minnesota State Bar Association",
+        "website": "https://www.mnbar.org/members/for-lawyers/lawyer-referral-service"
+      }
+    }
+  },
+  "MS": {
+    "name": "Mississippi",
+    "medicaid": {
+      "agency": "Mississippi Division of Medicaid",
+      "phone": "(601) 359-6050",
+      "website": "https://medicaid.ms.gov",
+      "ltssPhone": "(601) 359-6188",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Mississippi Department of Human Services Division of Aging Services",
+        "phone": "(601) 359-4929",
+        "website": "https://www.mdhs.ms.gov/aging-adult-services/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Mississippi ADRC",
+        "phone": "(601) 359-4929",
+        "website": "https://www.mdhs.ms.gov/aging-adult-services/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Mississippi SHIP",
+      "phone": "(800) 948-3090",
+      "website": "https://www.mdhs.ms.gov/aging-adult-services/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Mississippi Center for Legal Services",
+        "phone": "(601) 948-6752",
+        "website": "https://www.mslegalservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MS",
+      "stateBar": {
+        "name": "Mississippi Bar",
+        "website": "https://www.msbar.org/for-the-public/lawyer-referral-service.aspx"
+      }
+    }
+  },
+  "MO": {
+    "name": "Missouri",
+    "medicaid": {
+      "agency": "Missouri Department of Social Services",
+      "phone": "(573) 751-6922",
+      "website": "https://dss.mo.gov/mhd/",
+      "ltssPhone": "(573) 751-6392",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Mid-America Regional Council Area Agency on Aging",
+        "phone": "(816) 474-4240",
+        "website": "https://www.marc.org/aging/area-agency",
+        "coverage": "Kansas City Metro"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Missouri ADRC",
+        "phone": "(573) 751-6400",
+        "website": "https://health.mo.gov/seniors/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Missouri SHIP",
+      "phone": "(800) 390-3330",
+      "website": "https://health.mo.gov/seniors/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services of Eastern Missouri",
+        "phone": "(314) 534-4200",
+        "website": "https://www.lsem.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MO",
+      "stateBar": {
+        "name": "Missouri Bar",
+        "website": "https://www.mobar.org/public/findlawyer.htm"
+      }
+    }
+  },
+  "MT": {
+    "name": "Montana",
+    "medicaid": {
+      "agency": "Montana Department of Public Health & Human Services",
+      "phone": "(406) 444-4540",
+      "website": "https://dphhs.mt.gov/hcsd/medicaid",
+      "ltssPhone": "(406) 444-2590",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Montana Office on Aging",
+        "phone": "(406) 444-7788",
+        "website": "https://dphhs.mt.gov/SLTC/aging",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Montana ADRC",
+        "phone": "(406) 444-7788",
+        "website": "https://dphhs.mt.gov/SLTC/aging/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Montana SHIP",
+      "phone": "(800) 551-3191",
+      "website": "https://dphhs.mt.gov/SLTC/aging/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Montana Legal Services Association",
+        "phone": "(406) 543-8343",
+        "website": "https://www.mtlsa.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=MT",
+      "stateBar": {
+        "name": "State Bar of Montana",
+        "website": "https://www.montanabar.org/page/LawyerReferralService"
+      }
+    }
+  },
+  "NE": {
+    "name": "Nebraska",
+    "medicaid": {
+      "agency": "Nebraska Department of Health & Human Services",
+      "phone": "(402) 471-3121",
+      "website": "https://dhhs.ne.gov/Pages/Medicaid-Overview.aspx",
+      "ltssPhone": "(402) 471-9570",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Nebraska Department of Health & Human Services Division of Aging Services",
+        "phone": "(402) 471-2307",
+        "website": "https://dhhs.ne.gov/Pages/Aging-Services.aspx",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Nebraska ADRC",
+        "phone": "(402) 471-2307",
+        "website": "https://dhhs.ne.gov/Pages/ADRC.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Nebraska SHIP",
+      "phone": "(800) 234-7119",
+      "website": "https://www.doi.nebraska.gov/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid of Nebraska",
+        "phone": "(402) 348-1060",
+        "website": "https://www.legalaidofnebraska.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NE",
+      "stateBar": {
+        "name": "Nebraska State Bar Association",
+        "website": "https://www.nebar.org/general-public/find-a-lawyer"
+      }
+    }
+  },
+  "NV": {
+    "name": "Nevada",
+    "medicaid": {
+      "agency": "Nevada Department of Health & Human Services",
+      "phone": "(775) 684-3676",
+      "website": "https://dhhs.nv.gov/Programs/Healthcare/Medicaid/Medicaid/",
+      "ltssPhone": "(775) 687-0587",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Nevada Division of Aging & Disability Services",
+        "phone": "(775) 687-4210",
+        "website": "https://adsd.nv.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Nevada ADRC",
+        "phone": "(775) 687-4210",
+        "website": "https://adsd.nv.gov/Programs/Seniors/ADRC/ADRC_Prog/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Nevada SHIP",
+      "phone": "(800) 307-4444",
+      "website": "https://adsd.nv.gov/Programs/Seniors/SHIP/SHIP/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Nevada Legal Services",
+        "phone": "(702) 386-1070",
+        "website": "https://www.nevadalegal.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NV",
+      "stateBar": {
+        "name": "State Bar of Nevada",
+        "website": "https://www.nvbar.org/for-the-public/find-legal-help/lawyer-referral-service/"
+      }
+    }
+  },
+  "NH": {
+    "name": "New Hampshire",
+    "medicaid": {
+      "agency": "New Hampshire Department of Health & Human Services",
+      "phone": "(603) 271-9900",
+      "website": "https://www.dhhs.nh.gov/programs-services/medicaid",
+      "ltssPhone": "(603) 271-0866",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "New Hampshire Bureau of Elderly & Adult Services",
+        "phone": "(603) 271-4680",
+        "website": "https://www.dhhs.nh.gov/programs-services/long-term-supports-services/bureau-elderly-adult-services",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "New Hampshire ADRC",
+        "phone": "(866) 634-9412",
+        "website": "https://www.dhhs.nh.gov/programs-services/long-term-supports-services/servicelink-aging-disability-resource-center",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "New Hampshire SHIP",
+      "phone": "(866) 634-9412",
+      "website": "https://www.dhhs.nh.gov/programs-services/long-term-supports-services/servicelink-aging-disability-resource-center/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "New Hampshire Legal Assistance",
+        "phone": "(603) 224-3333",
+        "website": "https://www.nhlegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NH",
+      "stateBar": {
+        "name": "New Hampshire Bar Association",
+        "website": "https://www.nhbar.org/for-the-public/lawyer-referral-service/"
+      }
+    }
+  },
+  "NJ": {
+    "name": "New Jersey",
+    "medicaid": {
+      "agency": "New Jersey Department of Human Services",
+      "phone": "(609) 588-2600",
+      "website": "https://www.state.nj.us/humanservices/dmahs/clients/medicaid/",
+      "ltssPhone": "(609) 588-7049",
+      "hours": "Monday-Friday 8:30 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "New Jersey Division of Aging Services",
+        "phone": "(609) 588-3141",
+        "website": "https://www.state.nj.us/humanservices/doas/home/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "New Jersey ADRC",
+        "phone": "(877) 222-3737",
+        "website": "https://www.state.nj.us/humanservices/doas/services/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "New Jersey SHIP",
+      "phone": "(800) 792-8820",
+      "website": "https://www.state.nj.us/humanservices/doas/services/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services of New Jersey",
+        "phone": "(732) 572-9100",
+        "website": "https://www.lsnj.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NJ",
+      "stateBar": {
+        "name": "New Jersey State Bar Association",
+        "website": "https://www.njsba.com/for-the-public/lawyer-referral/"
+      }
+    }
+  },
+  "NM": {
+    "name": "New Mexico",
+    "medicaid": {
+      "agency": "New Mexico Human Services Department",
+      "phone": "(505) 827-3100",
+      "website": "https://www.hsd.state.nm.us/LookingForAssistance/medicaid.aspx",
+      "ltssPhone": "(505) 827-1337",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "New Mexico Aging & Long-Term Services Department",
+        "phone": "(505) 476-4799",
+        "website": "https://www.nmaging.state.nm.us",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "New Mexico ADRC",
+        "phone": "(866) 451-2901",
+        "website": "https://www.nmaging.state.nm.us/adrc.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "New Mexico SHIP",
+      "phone": "(800) 432-2080",
+      "website": "https://www.nmaging.state.nm.us/ship.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "New Mexico Legal Aid",
+        "phone": "(505) 982-9886",
+        "website": "https://www.newmexicolegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NM",
+      "stateBar": {
+        "name": "State Bar of New Mexico",
+        "website": "https://www.nmbar.org/for-the-public/find-a-lawyer.html"
+      }
+    }
+  },
+  "NY": {
+    "name": "New York",
+    "medicaid": {
+      "agency": "New York State Department of Health",
+      "phone": "(518) 474-3018",
+      "website": "https://www.health.ny.gov/health_care/medicaid/",
+      "ltssPhone": "(518) 474-8887",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "New York City Department for the Aging",
+        "phone": "(212) 244-6469",
+        "website": "https://www1.nyc.gov/site/dfta/index.page",
+        "coverage": "New York City"
+      },
+      {
+        "name": "Erie County Department of Senior Services",
+        "phone": "(716) 858-8526",
+        "website": "https://www3.erie.gov/senior-services",
+        "coverage": "Erie County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "New York ADRC",
+        "phone": "(844) 697-3505",
+        "website": "https://www.nyconnects.ny.gov",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "New York SHIP",
+      "phone": "(800) 701-0501",
+      "website": "https://www.nyconnects.ny.gov/providers/health-insurance-information-counseling-and-assistance-program-hiicap"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services NYC",
+        "phone": "(646) 442-3600",
+        "website": "https://www.legalservicesnyc.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NY",
+      "stateBar": {
+        "name": "New York State Bar Association",
+        "website": "https://www.nysba.org/public-resources/lawyer-referral-service/"
+      }
+    }
+  },
+  "NC": {
+    "name": "North Carolina",
+    "medicaid": {
+      "agency": "North Carolina Department of Health & Human Services",
+      "phone": "(919) 855-4100",
+      "website": "https://medicaid.ncdhhs.gov",
+      "ltssPhone": "(919) 855-4260",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "North Carolina Division of Aging & Adult Services",
+        "phone": "(919) 855-3400",
+        "website": "https://www.ncdhhs.gov/divisions/division-aging-and-adult-services",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "North Carolina ADRC",
+        "phone": "(855) 408-1555",
+        "website": "https://www.ncdhhs.gov/divisions/division-aging-and-adult-services/aging-disability-resource-centers",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "North Carolina SHIP",
+      "phone": "(855) 408-1212",
+      "website": "https://www.ncdhhs.gov/divisions/division-aging-and-adult-services/nc-ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid of North Carolina",
+        "phone": "(866) 219-5262",
+        "website": "https://www.legalaidnc.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=NC",
+      "stateBar": {
+        "name": "North Carolina State Bar",
+        "website": "https://www.ncbar.org/for-the-public/lawyer-referral-service/"
+      }
+    }
+  },
+  "ND": {
+    "name": "North Dakota",
+    "medicaid": {
+      "agency": "North Dakota Department of Human Services",
+      "phone": "(701) 328-2321",
+      "website": "https://www.nd.gov/dhs/services/medicalserv/medicaid/",
+      "ltssPhone": "(701) 328-4933",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "North Dakota Department of Human Services Aging Services",
+        "phone": "(701) 328-8910",
+        "website": "https://www.nd.gov/dhs/locations/regionalhsc/aging/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "North Dakota ADRC",
+        "phone": "(701) 328-8910",
+        "website": "https://www.nd.gov/dhs/locations/regionalhsc/aging/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "North Dakota SHIP",
+      "phone": "(888) 575-6611",
+      "website": "https://www.nd.gov/ndins/consumers/shick/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services of North Dakota",
+        "phone": "(701) 746-9455",
+        "website": "https://www.legalassist.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=ND",
+      "stateBar": {
+        "name": "State Bar Association of North Dakota",
+        "website": "https://www.sband.org/for-the-public/lawyer-referral-service"
+      }
+    }
+  },
+  "OH": {
+    "name": "Ohio",
+    "medicaid": {
+      "agency": "Ohio Department of Medicaid",
+      "phone": "(614) 752-3862",
+      "website": "https://medicaid.ohio.gov",
+      "ltssPhone": "(614) 752-6301",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Western Reserve Area Agency on Aging",
+        "phone": "(216) 621-0303",
+        "website": "https://www.psa10a.org",
+        "coverage": "Cleveland area"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Ohio ADRC",
+        "phone": "(866) 243-5678",
+        "website": "https://aging.ohio.gov/resources-and-programs/programs/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Ohio SHIP",
+      "phone": "(800) 686-1578",
+      "website": "https://aging.ohio.gov/resources-and-programs/programs/oshiip"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Society of Cleveland",
+        "phone": "(216) 687-1900",
+        "website": "https://www.lasclev.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=OH",
+      "stateBar": {
+        "name": "Ohio State Bar Association",
+        "website": "https://www.ohiobar.org/public-resources/lawyer-referral-service/"
+      }
+    }
+  },
+  "OK": {
+    "name": "Oklahoma",
+    "medicaid": {
+      "agency": "Oklahoma Health Care Authority",
+      "phone": "(405) 522-7300",
+      "website": "https://www.okhca.org",
+      "ltssPhone": "(405) 522-7417",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Oklahoma Department of Human Services Aging Services",
+        "phone": "(405) 521-2327",
+        "website": "https://oklahoma.gov/okdhs/services/aging.html",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Oklahoma ADRC",
+        "phone": "(405) 521-2327",
+        "website": "https://oklahoma.gov/okdhs/services/aging/adrc.html",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Oklahoma SHIP",
+      "phone": "(800) 763-2828",
+      "website": "https://www.oid.ok.gov/consumers/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Services of Oklahoma",
+        "phone": "(405) 557-0020",
+        "website": "https://www.legalaidok.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=OK",
+      "stateBar": {
+        "name": "Oklahoma Bar Association",
+        "website": "https://www.okbar.org/freelegalanswers/"
+      }
+    }
+  },
+  "OR": {
+    "name": "Oregon",
+    "medicaid": {
+      "agency": "Oregon Health Authority",
+      "phone": "(503) 945-5772",
+      "website": "https://www.oregon.gov/oha/HSD/OHP/Pages/index.aspx",
+      "ltssPhone": "(503) 945-6398",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Multnomah County Aging, Disability & Veterans Services",
+        "phone": "(503) 988-3646",
+        "website": "https://www.multco.us/ads",
+        "coverage": "Multnomah County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Oregon ADRC",
+        "phone": "(855) 673-2372",
+        "website": "https://www.oregon.gov/dhs/SENIORS-DISABILITIES/ADRC/Pages/index.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Oregon SHIP",
+      "phone": "(800) 722-4134",
+      "website": "https://www.oregon.gov/dcbs/insurance/shiba/pages/index.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Services of Oregon",
+        "phone": "(503) 224-4086",
+        "website": "https://lasoregon.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=OR",
+      "stateBar": {
+        "name": "Oregon State Bar",
+        "website": "https://www.osbar.org/public/ris/"
+      }
+    }
+  },
+  "PA": {
+    "name": "Pennsylvania",
+    "medicaid": {
+      "agency": "Pennsylvania Department of Human Services",
+      "phone": "(717) 787-2600",
+      "website": "https://www.dhs.pa.gov/Services/Assistance/Pages/Medical-Assistance.aspx",
+      "ltssPhone": "(717) 705-3705",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Philadelphia Corporation for Aging",
+        "phone": "(215) 765-9000",
+        "website": "https://www.pcacares.org",
+        "coverage": "Philadelphia"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Pennsylvania ADRC",
+        "phone": "(717) 783-1550",
+        "website": "https://www.aging.pa.gov/aging-services/Pages/ADRC.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Pennsylvania SHIP",
+      "phone": "(800) 783-7067",
+      "website": "https://www.aging.pa.gov/aging-services/insurance/Pages/APPRISE.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Community Legal Services of Philadelphia",
+        "phone": "(215) 981-3700",
+        "website": "https://clsphila.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=PA",
+      "stateBar": {
+        "name": "Pennsylvania Bar Association",
+        "website": "https://www.pabar.org/public/lawyer%20referral%20service/"
+      }
+    }
+  },
+  "RI": {
+    "name": "Rhode Island",
+    "medicaid": {
+      "agency": "Rhode Island Executive Office of Health & Human Services",
+      "phone": "(401) 462-5300",
+      "website": "https://eohhs.ri.gov/consumer/adults-and-seniors/health-coverage/medicaid-rhode-island",
+      "ltssPhone": "(401) 462-3421",
+      "hours": "Monday-Friday 8:30 AM - 4:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Rhode Island Division of Elderly Affairs",
+        "phone": "(401) 462-3000",
+        "website": "https://dea.ri.gov",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Rhode Island ADRC",
+        "phone": "(401) 462-4444",
+        "website": "https://dea.ri.gov/programs-services/point-ri",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Rhode Island SHIP",
+      "phone": "(401) 462-4444",
+      "website": "https://dea.ri.gov/programs-services/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Rhode Island Legal Services",
+        "phone": "(401) 274-2652",
+        "website": "https://www.rils.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=RI",
+      "stateBar": {
+        "name": "Rhode Island Bar Association",
+        "website": "https://www.ribar.com/For-the-Public/Lawyer-Referral-Service"
+      }
+    }
+  },
+  "SC": {
+    "name": "South Carolina",
+    "medicaid": {
+      "agency": "South Carolina Department of Health & Human Services",
+      "phone": "(803) 898-2500",
+      "website": "https://www.scdhhs.gov",
+      "ltssPhone": "(803) 898-0656",
+      "hours": "Monday-Friday 8:30 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "South Carolina Department on Aging",
+        "phone": "(803) 734-9900",
+        "website": "https://aging.sc.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "South Carolina ADRC",
+        "phone": "(866) 845-1550",
+        "website": "https://aging.sc.gov/programs-services/i-care-sc-adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "South Carolina SHIP",
+      "phone": "(800) 868-9095",
+      "website": "https://aging.sc.gov/programs-services/insurance-counseling-ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "South Carolina Legal Services",
+        "phone": "(803) 744-9430",
+        "website": "https://www.sclegal.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=SC",
+      "stateBar": {
+        "name": "South Carolina Bar",
+        "website": "https://www.scbar.org/public/get-legal-help/lawyer-referral-service/"
+      }
+    }
+  },
+  "SD": {
+    "name": "South Dakota",
+    "medicaid": {
+      "agency": "South Dakota Department of Social Services",
+      "phone": "(605) 773-3495",
+      "website": "https://dss.sd.gov/medicaid/",
+      "ltssPhone": "(605) 773-4085",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "South Dakota Department of Human Services Office of Adult Services & Aging",
+        "phone": "(605) 773-3656",
+        "website": "https://dhs.sd.gov/adultsandaging/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "South Dakota ADRC",
+        "phone": "(605) 773-3656",
+        "website": "https://dhs.sd.gov/adultsandaging/adrc.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "South Dakota SHIP",
+      "phone": "(800) 536-8197",
+      "website": "https://dlr.sd.gov/insurance/senior_health.aspx"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "East River Legal Services",
+        "phone": "(605) 336-9230",
+        "website": "https://www.erlservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=SD",
+      "stateBar": {
+        "name": "State Bar of South Dakota",
+        "website": "https://www.statebarofsouthdakota.com/p/cm/ld/fid=67"
+      }
+    }
+  },
+  "TN": {
+    "name": "Tennessee",
+    "medicaid": {
+      "agency": "Tennessee Department of Health TennCare",
+      "phone": "(615) 741-0213",
+      "website": "https://www.tn.gov/tenncare",
+      "ltssPhone": "(615) 507-6446",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Tennessee Commission on Aging & Disability",
+        "phone": "(615) 741-2056",
+        "website": "https://www.tn.gov/aging.html",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Tennessee ADRC",
+        "phone": "(866) 836-6678",
+        "website": "https://www.tn.gov/aging/our-services/adrc.html",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Tennessee SHIP",
+      "phone": "(877) 801-0044",
+      "website": "https://www.tn.gov/aging/our-services/ship.html"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid Society of Middle Tennessee",
+        "phone": "(615) 244-6610",
+        "website": "https://www.las.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=TN",
+      "stateBar": {
+        "name": "Tennessee Bar Association",
+        "website": "https://www.tba.org/public/find-a-lawyer"
+      }
+    }
+  },
+  "TX": {
+    "name": "Texas",
+    "medicaid": {
+      "agency": "Texas Health & Human Services Commission",
+      "phone": "(512) 424-6500",
+      "website": "https://www.hhs.texas.gov/services/health/medicaid-chip",
+      "ltssPhone": "(512) 438-3011",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Harris County Area Agency on Aging",
+        "phone": "(832) 393-4301",
+        "website": "https://csd.harriscountytx.gov/Pages/AAA.aspx",
+        "coverage": "Harris County"
+      },
+      {
+        "name": "Dallas Area Agency on Aging",
+        "phone": "(214) 871-5065",
+        "website": "https://www.nctcog.org/trans/sustdev/aging",
+        "coverage": "Dallas area"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Texas ADRC",
+        "phone": "(855) 937-2372",
+        "website": "https://www.hhs.texas.gov/services/aging/2-1-1-texas-your-texas-information-connection",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Texas SHIP",
+      "phone": "(800) 252-9240",
+      "website": "https://www.hhs.texas.gov/services/aging/health-insurance-counseling-advocacy-program"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Lone Star Legal Aid",
+        "phone": "(713) 652-0077",
+        "website": "https://www.lonestarlegal.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=TX",
+      "stateBar": {
+        "name": "State Bar of Texas",
+        "website": "https://www.texasbar.com/AM/Template.cfm?Section=Lawyer_Referral_Service_LRIS_"
+      }
+    }
+  },
+  "UT": {
+    "name": "Utah",
+    "medicaid": {
+      "agency": "Utah Department of Health & Human Services",
+      "phone": "(801) 538-6155",
+      "website": "https://medicaid.utah.gov",
+      "ltssPhone": "(801) 538-6570",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Utah Division of Aging & Adult Services",
+        "phone": "(801) 538-3910",
+        "website": "https://daas.utah.gov",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Utah ADRC",
+        "phone": "(801) 538-3910",
+        "website": "https://daas.utah.gov/services/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Utah SHIP",
+      "phone": "(800) 541-7735",
+      "website": "https://daas.utah.gov/services/ship/"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Utah Legal Services",
+        "phone": "(801) 328-8849",
+        "website": "https://www.utahlegalservices.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=UT",
+      "stateBar": {
+        "name": "Utah State Bar",
+        "website": "https://www.utahbar.org/public-services/find-a-lawyer/"
+      }
+    }
+  },
+  "VT": {
+    "name": "Vermont",
+    "medicaid": {
+      "agency": "Vermont Agency of Human Services",
+      "phone": "(802) 871-3000",
+      "website": "https://humanservices.vermont.gov/benefits-programs/medicaid",
+      "ltssPhone": "(802) 871-3151",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Vermont Department of Disabilities, Aging & Independent Living",
+        "phone": "(802) 241-0294",
+        "website": "https://dail.vermont.gov",
+        "coverage": "Statewide"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Vermont ADRC",
+        "phone": "(800) 642-5119",
+        "website": "https://dail.vermont.gov/about-us/divisions/adult-services-division/adult-protective-services/adrc",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Vermont SHIP",
+      "phone": "(800) 642-5119",
+      "website": "https://dail.vermont.gov/about-us/divisions/adult-services-division/adult-protective-services/ship"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Vermont Legal Aid",
+        "phone": "(802) 863-5620",
+        "website": "https://www.vtlegalaid.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=VT",
+      "stateBar": {
+        "name": "Vermont Bar Association",
+        "website": "https://www.vtbar.org/FOR%20THE%20PUBLIC/Find%20a%20Lawyer/Lawyer%20Referral%20Service.aspx"
+      }
+    }
+  },
+  "VA": {
+    "name": "Virginia",
+    "medicaid": {
+      "agency": "Virginia Department of Medical Assistance Services",
+      "phone": "(804) 786-7933",
+      "website": "https://www.dmas.virginia.gov",
+      "ltssPhone": "(804) 786-8099",
+      "hours": "Monday-Friday 8:15 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Virginia Department for Aging & Rehabilitative Services",
+        "phone": "(804) 662-9333",
+        "website": "https://www.vadrs.org/dars/index.htm",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Virginia ADRC",
+        "phone": "(844) 343-4359",
+        "website": "https://www.vadrs.org/dars/aging/adrc.htm",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Virginia SHIP",
+      "phone": "(800) 552-3402",
+      "website": "https://www.vadrs.org/dars/aging/ship.htm"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Services of Northern Virginia",
+        "phone": "(703) 778-6800",
+        "website": "https://www.lsnv.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=VA",
+      "stateBar": {
+        "name": "Virginia State Bar",
+        "website": "https://www.vsb.org/public/lawyer-referral-service"
+      }
+    }
+  },
+  "WA": {
+    "name": "Washington",
+    "medicaid": {
+      "agency": "Washington State Health Care Authority",
+      "phone": "(360) 725-1000",
+      "website": "https://www.hca.wa.gov/health-care-services-supports/apple-health-medicaid",
+      "ltssPhone": "(360) 725-1330",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Seattle-King County Area Agency on Aging",
+        "phone": "(206) 684-0500",
+        "website": "https://www.seattle.gov/aging-disability-services",
+        "coverage": "King County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Washington ADRC",
+        "phone": "(855) 567-0252",
+        "website": "https://www.dshs.wa.gov/altsa/home-and-community-services/aging-and-disability-services-administration",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Washington SHIP",
+      "phone": "(800) 562-6900",
+      "website": "https://www.insurance.wa.gov/statewide-health-insurance-benefits-advisors-shiba"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Northwest Justice Project",
+        "phone": "(206) 464-1519",
+        "website": "https://nwjustice.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=WA",
+      "stateBar": {
+        "name": "Washington State Bar Association",
+        "website": "https://www.wsba.org/for-the-public/find-legal-help/find-a-lawyer"
+      }
+    }
+  },
+  "WV": {
+    "name": "West Virginia",
+    "medicaid": {
+      "agency": "West Virginia Department of Health & Human Resources",
+      "phone": "(304) 558-1700",
+      "website": "https://dhhr.wv.gov/bms/",
+      "ltssPhone": "(304) 558-1742",
+      "hours": "Monday-Friday 8:30 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "West Virginia Bureau of Senior Services",
+        "phone": "(304) 558-3317",
+        "website": "https://dhhr.wv.gov/bss/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "West Virginia ADRC",
+        "phone": "(877) 987-4463",
+        "website": "https://dhhr.wv.gov/bss/Programs/ADRC/Pages/default.aspx",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "West Virginia SHIP",
+      "phone": "(877) 987-4463",
+      "website": "https://www.wvship.org"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid of West Virginia",
+        "phone": "(304) 342-6814",
+        "website": "https://www.lawv.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=WV",
+      "stateBar": {
+        "name": "West Virginia State Bar",
+        "website": "https://www.wvbar.org/public-resources/lawyer-referral-service/"
+      }
+    }
+  },
+  "WI": {
+    "name": "Wisconsin",
+    "medicaid": {
+      "agency": "Wisconsin Department of Health Services",
+      "phone": "(608) 266-1865",
+      "website": "https://www.dhs.wisconsin.gov/medicaid/index.htm",
+      "ltssPhone": "(608) 266-8481",
+      "hours": "Monday-Friday 8:00 AM - 4:30 PM"
+    },
+    "aaa": [
+      {
+        "name": "Milwaukee County Department on Aging",
+        "phone": "(414) 289-6874",
+        "website": "https://county.milwaukee.gov/EN/DHHS/Aging",
+        "coverage": "Milwaukee County"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Wisconsin ADRC",
+        "phone": "(855) 677-2372",
+        "website": "https://www.dhs.wisconsin.gov/adrc/index.htm",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Wisconsin SHIP",
+      "phone": "(800) 242-1060",
+      "website": "https://www.dhs.wisconsin.gov/benefit-specialists/medicare.htm"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Action of Wisconsin",
+        "phone": "(414) 278-7722",
+        "website": "https://www.legalaction.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=WI",
+      "stateBar": {
+        "name": "State Bar of Wisconsin",
+        "website": "https://www.wisbar.org/forPublic/INeedaLawyer/Pages/Lawyer-Referral-Service.aspx"
+      }
+    }
+  },
+  "WY": {
+    "name": "Wyoming",
+    "medicaid": {
+      "agency": "Wyoming Department of Health",
+      "phone": "(307) 777-7531",
+      "website": "https://health.wyo.gov/healthcarefin/medicaid/",
+      "ltssPhone": "(307) 777-6137",
+      "hours": "Monday-Friday 8:00 AM - 5:00 PM"
+    },
+    "aaa": [
+      {
+        "name": "Wyoming Department of Health Aging Division",
+        "phone": "(307) 777-7986",
+        "website": "https://health.wyo.gov/aging/",
+        "coverage": "Statewide coordination"
+      }
+    ],
+    "adrc": [
+      {
+        "name": "Wyoming ADRC",
+        "phone": "(307) 777-7986",
+        "website": "https://health.wyo.gov/aging/adrc/",
+        "coverage": "Statewide ADRC services"
+      }
+    ],
+    "ship": {
+      "name": "Wyoming SHIP",
+      "phone": "(800) 856-4398",
+      "website": "https://doi.wyo.gov/consumers-general/wyoming-state-health-insurance-information-program-wshiip"
+    },
+    "legal": {
+      "legalAid": {
+        "name": "Legal Aid of Wyoming",
+        "phone": "(307) 637-7668",
+        "website": "https://www.lawyoming.org"
+      },
+      "naela": "https://www.naela.org/findlawyer?state=WY",
+      "stateBar": {
+        "name": "Wyoming State Bar",
+        "website": "https://www.wyomingbar.org/for-the-public-legal-resources/"
+      }
+    }
+  }
+}
